@@ -1,0 +1,9 @@
+# requirements.txt
+langchain==0.1.20  # PINNING the version to fix import issues
+langchain-google-genai
+python-dotenv
+
+# Tool Dependencies
+pylint
+radon
+pathlib

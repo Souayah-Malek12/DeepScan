@@ -1,0 +1,10 @@
+# .gitignore
+# Environment files
+.env
+.venv/
+__pycache__/
+
+# Output and temporary files
+/reports/
+*.pyc
+*.log
